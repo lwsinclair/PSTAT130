@@ -1,0 +1,9 @@
+                                                       Exercise 2                                                       
+
+Host City  Year    Country
+Rio        2016  Brazil
+London     2012  England
+Beijing    2008  China
+Athens     2004  Greece
+Sydney     2000  Australia
+

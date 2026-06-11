@@ -1,0 +1,39 @@
+                                                   Question 2: part A                                                   
+
+  Obs  X     Y  W
+    1  5  11.1
+    2  6  12.2
+    3  7  13.3
+    4  8  14.4
+    5  5     .  a
+    6  6     .  b
+    7  9     .  z
+
+                                                   Question 2: part B                                                   
+
+  Obs  X     Y  W    Z
+    1  5  11.1       .
+    2  6  12.2       .
+    3  7  13.3       .
+    4  8  14.4       .
+    5  5     .  a    .
+    6  6     .  b    .
+    7  9     .  z    .
+    8  .     .     100
+    9  .     .     200
+
+                                                   Question 2: part C                                                   
+
+  Obs  X     Y  W
+    1  5  11.1  a
+    2  6  12.2  b
+    3  7  13.3
+    4  8  14.4
+    5  9     .  z
+
+                                                   Question 2: part D                                                   
+
+  Obs  X     Y  W
+    1  5  11.1  a
+    2  6  12.2  b
+

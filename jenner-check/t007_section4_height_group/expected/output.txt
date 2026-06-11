@@ -1,0 +1,72 @@
+                                                Question 1: Height Data                                                 
+
+  Obs    ID  HEIGHT  UNITS
+    1  ID1       68  IN
+    2  ID2      172  CM
+    3  ID3       71  IN
+    4  ID4      155  CM
+    5  ID5       65  IN
+    6  ID6      180  CM
+    7  ID7       70  IN
+    8  ID8      162  CM
+    9  ID9       67  IN
+   10  ID10     175  CM
+
+                                                Question 1: Height Data                                                 
+
+
+  Obs    ID         HEIGHT
+-----  ----  -------------
+    1  ID1              68
+    2  ID2   67.7165354331
+    3  ID3              71
+    4  ID4   61.0236220472
+    5  ID5              65
+    6  ID6   70.8661417323
+    7  ID7              70
+    8  ID8   63.7795275591
+    9  ID9              67
+   10  ID10  68.8976377953
+
+                                                 Question 2: Group Data                                                 
+
+  Obs    ID  GROUP
+    1  ID1   A
+    2  ID2   B
+    3  ID3   A
+    4  ID4   B
+    5  ID5   A
+    6  ID6   B
+    7  ID7   A
+    8  ID8   B
+    9  ID9   A
+   10  ID10  B
+
+                                                 Question 2: Group Data                                                 
+
+
+  Obs    ID  GROUP         HEIGHT
+-----  ----  -----  -------------
+    1  ID1   A                 68
+    2  ID10  B      68.8976377953
+    3  ID2   B      67.7165354331
+    4  ID3   A                 71
+    5  ID4   B      61.0236220472
+    6  ID5   A                 65
+    7  ID6   B      70.8661417323
+    8  ID7   A                 70
+    9  ID8   B      63.7795275591
+   10  ID9   A                 67
+
+                                                 Question 2: Group Data                                                 
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : height
+
+        group             N Obs           Mean        Std Dev
+        -----------------------------------------------------
+        A                     5     68.2000000      2.3874673
+        B                     5     66.4566929      3.9898035
+        -----------------------------------------------------
+

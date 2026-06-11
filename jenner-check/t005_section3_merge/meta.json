@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_section3_merge",
+  "source_file": "Section3.sas",
+  "tier": "real_data",
+  "notes": "Question 2 from Section3: SET stacking and MERGE with BY key using three inline DATALINES datasets (one/two/three), inner join with IN= option. Fully self-contained.",
+  "source_blob_sha": "6f0486766e6b0d92e9948eceebca647460261f96",
+  "source_commit": "f1ff7cd7f8e187c6b73ca4e08863d14544d8b0ba"
+}

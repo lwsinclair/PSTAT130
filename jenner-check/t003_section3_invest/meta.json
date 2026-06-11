@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_section3_invest",
+  "source_file": "PSTAT130_HW3.sas",
+  "tier": "real_data",
+  "notes": "Question 1 from HW3: compound interest DO loop outputting one row per year, PROC PRINT with DOLLAR format. No external data needed.",
+  "source_blob_sha": "1d417b2a2262a356f73b32c8d526263e0e0168c9",
+  "source_commit": "f1ff7cd7f8e187c6b73ca4e08863d14544d8b0ba"
+}

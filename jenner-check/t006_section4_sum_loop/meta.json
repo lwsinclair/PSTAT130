@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_section4_sum_loop",
+  "source_file": "Section4.sas",
+  "tier": "real_data",
+  "notes": "Questions 1-2 from Section4: DO loop with conditional OUTPUT, missing value behavior comparing sum statement vs SUM() function vs addition. Fully self-contained.",
+  "source_blob_sha": "f379e279726f1725112d4329d602fca23a0100b9",
+  "source_commit": "f1ff7cd7f8e187c6b73ca4e08863d14544d8b0ba"
+}

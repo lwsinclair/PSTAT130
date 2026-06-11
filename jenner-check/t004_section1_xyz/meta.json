@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_section1_xyz",
+  "source_file": "Section1.sas",
+  "tier": "real_data",
+  "notes": "Exercise 2 from Section1: simple numeric CARDS dataset, PROC PRINT. Fully self-contained.",
+  "source_blob_sha": "672473e869d4f53ba5ac406ca537557bbc137686",
+  "source_commit": "f1ff7cd7f8e187c6b73ca4e08863d14544d8b0ba"
+}

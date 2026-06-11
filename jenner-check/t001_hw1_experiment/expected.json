@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-11T22:55:00Z",
+  "_captured_run_id": "r_019eb8e3c50275629ef52f3f5d6f272f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA experiment",
+    "NOTE: Processing inline DATALINES (12 lines)",
+    "NOTE: Read 12 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

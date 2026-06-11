@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hw1_experiment",
+  "source_file": "HW1_PSTAT130.sas",
+  "tier": "real_data",
+  "notes": "Question 3 from HW1: experiment dataset with DATALINES, PROC FORMAT with value range, PROC MEANS by treatment group, PROC PRINT with labels. Fully self-contained.",
+  "source_blob_sha": "867a4d35db4699d99f8f1b8fbd71cbf5b1c792b4",
+  "source_commit": "f1ff7cd7f8e187c6b73ca4e08863d14544d8b0ba"
+}

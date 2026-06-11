@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_section2_olympics",
+  "source_file": "Section2.sas",
+  "tier": "real_data",
+  "notes": "Exercise 2 from Section2: Olympics host cities dataset with CARDS inline data, PROC PRINT with labels and noobs. Fully self-contained.",
+  "source_blob_sha": "bfcf5eb61ebc4404784b6677fd235b7a0da1f674",
+  "source_commit": "f1ff7cd7f8e187c6b73ca4e08863d14544d8b0ba"
+}

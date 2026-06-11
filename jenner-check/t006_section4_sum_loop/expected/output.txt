@@ -1,0 +1,12 @@
+                                                       Question 1                                                       
+
+  Obs   X   N   I
+    1  18  20  18
+    2  19  20  19
+    3  20  20  20
+
+                                                       Question 2                                                       
+
+  Obs  C  X  Y  A  B  D  Z
+    1  5  .  5  .  5  5  .
+
